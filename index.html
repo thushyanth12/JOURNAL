@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PharmSci Online — Journal of Pharmaceutical &amp; Biomedical Discoveries</title>
+    <meta name="description" content="Peer-reviewed Gold Open Access journal in drug delivery, nanomedicine, pharmacology, medicinal chemistry, and phytochemistry. Indexed in Scopus, Web of Science, and PubMed Central.">
+    
+    <!-- Open Graph & Schema.org -->
+    <meta property="og:title" content="PharmSci Online — Peer-Reviewed Open Access Discoveries">
+    <meta property="og:description" content="Discover breakthrough research in targeted nanomedicine, molecular pharmacology, and bio-therapeutics.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://pharmscionline.org">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Promo Ribbon -->
+    <aside class="promo-ribbon" aria-label="Journal Announcement">
+        <div class="promo-ribbon-content">
+            <span class="promo-badge">Volume 16 • Issue 3</span>
+            <span>Special Issue: AI-Guided Drug Design &amp; Targeted Nanomedicine. Full institutional waivers available.</span>
+            <a href="authors.html#waiver-policy">Check Waiver Eligibility <span aria-hidden="true">&rarr;</span></a>
+        </div>
+    </aside>
+
+    <!-- Global Navigation -->
+    <header class="global-nav" id="global-nav">
+        <div class="global-nav-content">
+            <!-- Brand Logo -->
+            <a href="index.html" class="apple-logo-link" aria-label="PharmSci Online Home">
+                <svg class="apple-logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                    <path d="M2 12h20"></path>
+                </svg>
+                <span>PharmSci</span>
+                <span class="brand-subtext">Online</span>
+            </a>
+
+            <!-- Nav Links -->
+            <nav aria-label="Primary Navigation">
+                <ul class="global-nav-menu" role="menubar">
+                    <li role="none"><a href="index.html" class="global-nav-link active" role="menuitem">Discover</a></li>
+                    <li role="none"><a href="#research-repository" class="global-nav-link filter-nav-link" data-filter="pharmaceutics" role="menuitem">Pharmaceutics</a></li>
+                    <li role="none"><a href="#research-repository" class="global-nav-link filter-nav-link" data-filter="pharmacology" role="menuitem">Pharmacology</a></li>
+                    <li role="none"><a href="#research-repository" class="global-nav-link filter-nav-link" data-filter="medchem" role="menuitem">Medicinal Chem</a></li>
+                    <li role="none"><a href="#research-repository" class="global-nav-link filter-nav-link" data-filter="nanomed" role="menuitem">Nanomedicine</a></li>
+                    <li role="none"><a href="#research-repository" class="global-nav-link filter-nav-link" data-filter="phytochem" role="menuitem">Phytochemistry</a></li>
+                    <li role="none"><a href="authors.html" class="global-nav-link" role="menuitem">Author Hub</a></li>
+                </ul>
+            </nav>
+
+            <!-- Nav Actions -->
+            <div class="global-nav-actions">
+                <button type="button" class="nav-icon-btn" id="search-open-btn" aria-label="Open Search">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+                <button type="button" class="nav-icon-btn" id="bag-open-btn" aria-label="Saved Reading Library, 1 article">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                    </svg>
+                    <span class="bag-badge-count" id="bag-count-badge">1</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Journal Hero Header -->
+        <section class="journal-hero-header" aria-labelledby="journal-main-heading">
+            <div class="container-wide">
+                <div class="journal-header-grid">
+                    <div>
+                        <h1 id="journal-main-heading" class="journal-title-main">Research.</h1>
+                        <p class="journal-title-desc">Peer-reviewed open access repository for pioneering discoveries in pharmacology, molecular therapeutics, and pharmaceutical sciences.</p>
+                    </div>
+
+                    <!-- Journal Metrics Strip -->
+                    <div class="journal-stat-strip" role="region" aria-label="Journal Performance Metrics">
+                        <div class="stat-item">
+                            <span class="stat-num tabular-nums">5.8</span>
+                            <span class="stat-label">Impact Factor</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num tabular-nums">4.8</span>
+                            <span class="stat-label">CiteScore</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num tabular-nums">21d</span>
+                            <span class="stat-label">Median Review</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num tabular-nums">100%</span>
+                            <span class="stat-label">Gold OA (CC-BY)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Discipline Filter Buttons -->
+                <nav class="discipline-nav" aria-label="Filter Research by Discipline">
+                    <button type="button" class="discipline-pill-btn active" data-category="all">
+                        <span>All Disciplines</span>
+                    </button>
+                    <button type="button" class="discipline-pill-btn" data-category="nanomed">
+                        <svg class="discipline-pill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/></svg>
+                        <span>Nanomedicine</span>
+                    </button>
+                    <button type="button" class="discipline-pill-btn" data-category="medchem">
+                        <svg class="discipline-pill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/></svg>
+                        <span>Medicinal Chem</span>
+                    </button>
+                    <button type="button" class="discipline-pill-btn" data-category="pharmaceutics">
+                        <svg class="discipline-pill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+                        <span>Pharmaceutics</span>
+                    </button>
+                    <button type="button" class="discipline-pill-btn" data-category="pharmacology">
+                        <svg class="discipline-pill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                        <span>Pharmacology</span>
+                    </button>
+                    <button type="button" class="discipline-pill-btn" data-category="phytochem">
+                        <svg class="discipline-pill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M12 6v12M6 12h12"/></svg>
+                        <span>Phytochemistry</span>
+                    </button>
+                </nav>
+            </div>
+        </section>
+
+        <!-- Flagship Hero Publication (Cinematic Editorial Feature) -->
+        <section class="section-flagship" aria-labelledby="flagship-heading">
+            <div class="container-wide">
+                <article class="flagship-card" data-category="nanomed">
+                    <div class="flagship-content">
+                        <div>
+                            <div class="flagship-header-meta">
+                                <span class="badge badge-oa">Gold Open Access</span>
+                                <span class="badge badge-peer">Peer Reviewed</span>
+                                <span class="badge badge-amber">Editor's Choice</span>
+                            </div>
+
+                            <h2 id="flagship-heading" class="flagship-title">Targeted mRNA Delivery in Metastatic Carcinoma</h2>
+                            
+                            <p class="flagship-abstract">
+                                Ionizable lipid nanoparticle (LNP) vectors formulated with synthetic amino-lipids demonstrate preferential biodistribution toward pulmonary tumor tissue, achieving 98.4% mRNA encapsulation and sustained functional translation in vivo.
+                            </p>
+
+                            <div class="flagship-doi-strip">
+                                <span>DOI: 10.1016/j.pharmsci.2026.1042</span>
+                                <span>•</span>
+                                <span>Vol. 16, Issue 3, pp. 248–261</span>
+                            </div>
+                        </div>
+
+                        <div class="flagship-actions">
+                            <a href="article.html" class="btn btn-primary">Read Full Paper</a>
+                            <button type="button" class="btn btn-secondary save-paper-btn" data-paper-id="paper-1042" data-paper-title="Targeted mRNA Delivery in Metastatic Carcinoma" data-paper-doi="10.1016/j.pharmsci.2026.1042">Save to Library</button>
+                            <a href="authors.html" class="link-cta" style="color: #93c5fd;">Author Guidelines &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="flagship-visual-frame">
+                        <img src="images/hero_nanomedicine_mrna.jpg" alt="3D molecular visualization of an ionizable lipid nanoparticle (LNP) encapsulating mRNA" loading="eager" width="800" height="450">
+                        <div class="flagship-caption-overlay">
+                            <span>Fig. 1 • Cryo-EM Reconstruction: LNP-94 Bilayer (4.2 nm)</span>
+                            <span class="tabular-nums">98.4% Encapsulation</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Research Bento Grid Repository -->
+        <section class="section-research-grid" id="research-repository" aria-labelledby="repo-heading">
+            <div class="container-wide">
+                <div class="section-header-group">
+                    <p class="section-eyebrow">Peer-Reviewed Articles</p>
+                    <h2 id="repo-heading" class="section-title">Latest Research Publications.</h2>
+                    <p class="section-title-sub">Explore rigorously evaluated methodologies, chemical syntheses, and clinical pharmacology datasets.</p>
+                </div>
+
+                <div class="research-cards-grid" id="research-cards-container">
+                    
+                    <!-- Card 1: AI Medicinal Chemistry (Span 7) -->
+                    <article class="research-card card-span-7" data-category="medchem">
+                        <div class="research-card-image-wrap tall">
+                            <img src="images/ai_drug_discovery_docking.jpg" alt="Computational structural biology showing protein kinase binding pocket and ligand docking mesh" loading="lazy">
+                            <div class="image-tag-overlay">
+                                <span class="badge badge-peer">Medicinal Chemistry</span>
+                            </div>
+                        </div>
+                        <div class="research-card-body">
+                            <div>
+                                <div class="card-meta-line">
+                                    <span class="tabular-nums">Published: 28 Feb 2026</span>
+                                    <span>•</span>
+                                    <span class="tabular-nums">DOI: 10.1016/j.pharmsci.2026.0914</span>
+                                </div>
+                                <h3 class="card-paper-title">AI Generative Diffusion in Protein-Ligand Docking</h3>
+                                <p class="card-paper-desc">
+                                    Integration of deep generative diffusion models with physics-based score functions enables sub-angstrom ligand pose prediction across a 2.4 million compound chemical library.
+                                </p>
+                            </div>
+
+                            <div class="card-citation-strip">
+                                <div class="citation-swatches" aria-label="Citation format preview">
+                                    <button type="button" class="citation-btn active" data-format="APA">APA</button>
+                                    <button type="button" class="citation-btn" data-format="VAN">VAN</button>
+                                    <button type="button" class="citation-btn" data-format="BIB">BIB</button>
+                                </div>
+                                <div class="card-actions-strip">
+                                    <a href="article.html" class="btn btn-secondary btn-sm">Read Paper</a>
+                                    <button type="button" class="btn btn-primary btn-sm save-paper-btn" data-paper-id="paper-0914" data-paper-title="AI Generative Diffusion in Protein-Ligand Docking" data-paper-doi="10.1016/j.pharmsci.2026.0914">Save</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 2: Pharmaceutics Hydrogel (Span 5) -->
+                    <article class="research-card card-span-5" data-category="pharmaceutics">
+                        <div class="research-card-image-wrap tall">
+                            <img src="images/sustained_release_hydrogel.jpg" alt="Confocal laser scanning microscopy of sustained release biodegradable hydrogel polymer network" loading="lazy">
+                            <div class="image-tag-overlay">
+                                <span class="badge badge-oa">Pharmaceutics</span>
+                            </div>
+                        </div>
+                        <div class="research-card-body">
+                            <div>
+                                <div class="card-meta-line">
+                                    <span class="tabular-nums">Published: 24 Feb 2026</span>
+                                    <span>•</span>
+                                    <span class="tabular-nums">DOI: 10.1016/j.pharmsci.2026.0892</span>
+                                </div>
+                                <h3 class="card-paper-title">Thermo-Responsive Polymer Hydrogels</h3>
+                                <p class="card-paper-desc">
+                                    In-situ forming biodegradable matrices maintain localized drug concentrations over 30 days without initial burst release.
+                                </p>
+                            </div>
+
+                            <div class="card-citation-strip">
+                                <div class="citation-swatches">
+                                    <button type="button" class="citation-btn active" data-format="APA">APA</button>
+                                    <button type="button" class="citation-btn" data-format="VAN">VAN</button>
+                                    <button type="button" class="citation-btn" data-format="BIB">BIB</button>
+                                </div>
+                                <div class="card-actions-strip">
+                                    <a href="article.html" class="btn btn-secondary btn-sm">Read Paper</a>
+                                    <button type="button" class="btn btn-primary btn-sm save-paper-btn" data-paper-id="paper-0892" data-paper-title="Thermo-Responsive Polymer Hydrogels" data-paper-doi="10.1016/j.pharmsci.2026.0892">Save</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 3: Pharmacology Kinase Inhibitor (Span 6) -->
+                    <article class="research-card card-span-6" data-category="pharmacology">
+                        <div class="research-card-image-wrap">
+                            <img src="images/dual_kinase_inhibitor.jpg" alt="Atomic ribbon model of oncogenic tyrosine kinase enzyme with ATP-competitive inhibitor" loading="lazy">
+                            <div class="image-tag-overlay">
+                                <span class="badge badge-peer">Pharmacology</span>
+                            </div>
+                        </div>
+                        <div class="research-card-body">
+                            <div>
+                                <div class="card-meta-line">
+                                    <span class="tabular-nums">Published: 20 Feb 2026</span>
+                                    <span>•</span>
+                                    <span class="tabular-nums">DOI: 10.1016/j.pharmsci.2026.0718</span>
+                                </div>
+                                <h3 class="card-paper-title">Dual Kinase Inhibition in Metastatic NSCLC</h3>
+                                <p class="card-paper-desc">
+                                    Phase II pharmacokinetics reveal central nervous system penetration with a low IC50 of 1.4 nM against EGFR-T790M resistance mutations.
+                                </p>
+                            </div>
+
+                            <div class="card-citation-strip">
+                                <div class="citation-swatches">
+                                    <button type="button" class="citation-btn active" data-format="APA">APA</button>
+                                    <button type="button" class="citation-btn" data-format="VAN">VAN</button>
+                                    <button type="button" class="citation-btn" data-format="BIB">BIB</button>
+                                </div>
+                                <div class="card-actions-strip">
+                                    <a href="article.html" class="btn btn-secondary btn-sm">Read Paper</a>
+                                    <button type="button" class="btn btn-primary btn-sm save-paper-btn" data-paper-id="paper-0718" data-paper-title="Dual Kinase Inhibition in Metastatic NSCLC" data-paper-doi="10.1016/j.pharmsci.2026.0718">Save</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 4: Phytochemistry Botanical Extraction (Span 6) -->
+                    <article class="research-card card-span-6" data-category="phytochem">
+                        <div class="research-card-image-wrap">
+                            <img src="images/botanical_phytochemistry.jpg" alt="Pharmaceutical phytochemistry laboratory showing isolated bioactive flavonoid crystals" loading="lazy">
+                            <div class="image-tag-overlay">
+                                <span class="badge badge-oa">Phytochemistry</span>
+                            </div>
+                        </div>
+                        <div class="research-card-body">
+                            <div>
+                                <div class="card-meta-line">
+                                    <span class="tabular-nums">Published: 16 Feb 2026</span>
+                                    <span>•</span>
+                                    <span class="tabular-nums">DOI: 10.1016/j.pharmsci.2026.0544</span>
+                                </div>
+                                <h3 class="card-paper-title">Green Extraction of Antioxidant Flavonoids</h3>
+                                <p class="card-paper-desc">
+                                    Supercritical fluid extraction delivers 94.6% purity of polyphenolic bioactives with documented radical-scavenging activity.
+                                </p>
+                            </div>
+
+                            <div class="card-citation-strip">
+                                <div class="citation-swatches">
+                                    <button type="button" class="citation-btn active" data-format="APA">APA</button>
+                                    <button type="button" class="citation-btn" data-format="VAN">VAN</button>
+                                    <button type="button" class="citation-btn" data-format="BIB">BIB</button>
+                                </div>
+                                <div class="card-actions-strip">
+                                    <a href="article.html" class="btn btn-secondary btn-sm">Read Paper</a>
+                                    <button type="button" class="btn btn-primary btn-sm save-paper-btn" data-paper-id="paper-0544" data-paper-title="Green Extraction of Antioxidant Flavonoids" data-paper-doi="10.1016/j.pharmsci.2026.0544">Save</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Author APC & Turnaround Estimator -->
+        <section class="section-estimator" id="estimator-section" aria-labelledby="estimator-heading">
+            <div class="container-wide">
+                <div class="estimator-container">
+                    <div class="estimator-info">
+                        <span class="badge badge-peer" style="margin-bottom: 12px;">Author Transparency</span>
+                        <h2 id="estimator-heading">Open Access Fee Waiver &amp; Timeline Estimator.</h2>
+                        <p>Calculate your expected review turnaround time and verify full institutional publication fee waiver eligibility prior to submission.</p>
+                        <div style="display: flex; gap: 12px; align-items: center; flex-wrap: wrap;">
+                            <a href="authors.html" class="btn btn-primary">Open Submission Portal</a>
+                            <a href="authors.html#peer-review" class="link-cta">Peer-Review Roadmap &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="estimator-card" role="region" aria-label="Interactive Manuscript Estimator">
+                        <div class="form-group">
+                            <label for="manuscript-type-select" class="form-label">Manuscript Track</label>
+                            <select id="manuscript-type-select" class="form-select">
+                                <option value="original" data-days="21">Original Research Article — Standard (21 days)</option>
+                                <option value="review" data-days="28" selected>Comprehensive Review Article (28 days)</option>
+                                <option value="communication" data-days="14">Rapid Short Communication (14 days)</option>
+                                <option value="monograph" data-days="35">Thematic Issue Monograph (35 days)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="waiver-tier-select" class="form-label">Author Institutional Affiliation</label>
+                            <select id="waiver-tier-select" class="form-select">
+                                <option value="tier-partner" data-cost="0" selected>Partner University / National Research Council (100% Waiver — $0)</option>
+                                <option value="tier-developing" data-cost="450">Research4Life / Developing Nation Tier (75% Waiver — $450)</option>
+                                <option value="tier-corporate" data-cost="1200">Commercial / Industry-Sponsored Study ($1,200)</option>
+                            </select>
+                        </div>
+
+                        <div class="estimate-output-box">
+                            <div>
+                                <div style="font-size: 0.75rem; color: var(--color-text-tertiary); font-weight: 500;">ESTIMATED TURNAROUND &amp; NET APC</div>
+                                <div class="estimate-value" id="estimate-result-text">28 Days • $0.00</div>
+                            </div>
+                            <a href="authors.html" class="btn btn-primary btn-sm">Start Submission</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Volume 16 Monograph Showcase -->
+        <section class="section-monograph" aria-labelledby="monograph-heading">
+            <div class="container-wide">
+                <div class="monograph-container">
+                    <div class="monograph-cover-wrap">
+                        <img src="images/journal_volume16_cover.jpg" alt="Hardcopy print edition cover of PharmSci Online Volume 16" width="300" height="400">
+                    </div>
+                    <div class="monograph-content">
+                        <span class="badge badge-amber" style="margin-bottom: 12px; width: fit-content;">Annual Thematic Issue</span>
+                        <h2 id="monograph-heading" style="margin-bottom: 14px;">Volume 16: Targeted Nanomedicine &amp; Oncology</h2>
+                        <p style="color: var(--color-text-secondary); margin-bottom: 20px; font-size: 1.125rem;">
+                            Curated compilation of 18 peer-reviewed open access papers focusing on next-generation lipid formulations, organ-selective drug distribution, and translational cancer therapeutics.
+                        </p>
+                        <div style="display: flex; gap: 14px; align-items: center; flex-wrap: wrap;">
+                            <a href="article.html" class="btn btn-dark">View Monograph Index</a>
+                            <a href="authors.html" class="link-cta">Propose a Special Issue &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Journal Standards Bento Grid -->
+        <section class="section-standards" aria-labelledby="standards-heading">
+            <div class="container-wide">
+                <div class="section-header-group text-center">
+                    <p class="section-eyebrow">Publication Ethics</p>
+                    <h2 id="standards-heading" class="section-title">The Scientific Standard.</h2>
+                    <p class="section-title-sub" style="margin-left: auto; margin-right: auto;">Our editorial and technical requirements preserve archival permanence and methodological reproducibility.</p>
+                </div>
+
+                <div class="standards-grid">
+                    <div class="standard-card">
+                        <div class="standard-icon" aria-hidden="true">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        </div>
+                        <h3 class="standard-title">21-Day First Decision</h3>
+                        <p class="standard-desc">Rigorous double-blind peer review managed by academic editors with transparent tracking at each milestone.</p>
+                    </div>
+
+                    <div class="standard-card">
+                        <div class="standard-icon" aria-hidden="true">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                        </div>
+                        <h3 class="standard-title">Scopus &amp; WoS Indexed</h3>
+                        <p class="standard-desc">Indexed across major databases including Scopus, ESCI (Web of Science), PubMed Central, and DOAJ.</p>
+                    </div>
+
+                    <div class="standard-card">
+                        <div class="standard-icon" aria-hidden="true">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+                        </div>
+                        <h3 class="standard-title">Gold Open Access</h3>
+                        <p class="standard-desc">Immediate open access under Creative Commons CC-BY 4.0 licenses. Authors retain complete copyright.</p>
+                    </div>
+
+                    <div class="standard-card">
+                        <div class="standard-icon" aria-hidden="true">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        </div>
+                        <h3 class="standard-title">Permanent CrossRef DOI</h3>
+                        <p class="standard-desc">Continuous Crossmark version auditing, automated ORCID synchronization, and long-term Portico archiving.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Slide-Out Reading List Drawer -->
+    <div class="modal-overlay" id="modal-overlay" aria-hidden="true"></div>
+
+    <aside class="bag-drawer" id="bag-drawer" aria-labelledby="drawer-title" aria-hidden="true">
+        <div class="drawer-header">
+            <h2 id="drawer-title" class="drawer-title">Saved Articles &amp; Citations</h2>
+            <button type="button" class="drawer-close-btn" id="bag-close-btn" aria-label="Close Library Drawer">&times;</button>
+        </div>
+        <div class="drawer-body" id="bag-items-list">
+            <!-- Dynamic Items Injected Here -->
+            <div class="bag-item-card" data-paper-id="paper-1042">
+                <div class="bag-item-details">
+                    <div class="bag-item-title">Targeted mRNA Delivery in Metastatic Carcinoma</div>
+                    <div class="bag-item-price">DOI: 10.1016/j.pharmsci.2026.1042</div>
+                    <span class="badge badge-oa" style="margin-top: 6px;">Gold OA • Full Text Available</span>
+                    <button type="button" class="bag-item-remove" data-paper-id="paper-1042">Remove from Library</button>
+                </div>
+            </div>
+        </div>
+        <div class="drawer-footer">
+            <div class="drawer-subtotal">
+                <span>Selected Papers</span>
+                <span id="bag-subtotal-display">1 Paper</span>
+            </div>
+            <button type="button" class="btn btn-primary" style="width: 100%;" id="export-citations-btn">Export Citations (.RIS / BibTeX)</button>
+        </div>
+    </aside>
+
+    <!-- Quick Search Modal -->
+    <div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-label="Search Journal Articles">
+        <div class="search-inner-container">
+            <div class="search-bar-wrap">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                <input type="search" class="search-input" id="site-search-input" placeholder="Search by paper title, DOI, author, or keyword (e.g. mRNA, kinase, hydrogel)..." autocomplete="off">
+                <button type="button" class="search-close-btn" id="search-close-btn">Close</button>
+            </div>
+            <div class="search-quick-tags">
+                <span style="font-size: 0.75rem; color: var(--color-text-tertiary); font-weight: 600;">POPULAR:</span>
+                <button type="button" class="quick-tag" data-query="mRNA">mRNA Nanomedicine</button>
+                <button type="button" class="quick-tag" data-query="kinase">Kinase Inhibitors</button>
+                <button type="button" class="quick-tag" data-query="hydrogel">Hydrogels</button>
+                <button type="button" class="quick-tag" data-query="diffusion">Generative AI</button>
+                <button type="button" class="quick-tag" data-query="flavonoid">Phytochemistry</button>
+            </div>
+            <div id="search-results-box" style="margin-top: 20px; max-height: 280px; overflow-y: auto;"></div>
+        </div>
+    </div>
+
+    <!-- Global Footer -->
+    <footer class="global-footer">
+        <div class="container-wide">
+            <div class="footer-nav-grid">
+                <div>
+                    <a href="index.html" class="apple-logo-link" style="margin-bottom: 12px;">
+                        <span>PharmSci Online</span>
+                    </a>
+                    <p style="font-size: 0.8125rem; line-height: 1.6; max-width: 30ch;">
+                        The international peer-reviewed journal dedicated to rapid, transparent dissemination of pharmaceutical science discoveries.
+                    </p>
+                    <p style="font-size: 0.75rem; color: var(--color-text-tertiary); margin-top: 8px;">
+                        ISSN: 2167-910X • COPE Member
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="footer-col-title">Disciplines</h4>
+                    <ul class="footer-link-list">
+                        <li><a href="#research-repository">Nanomedicine</a></li>
+                        <li><a href="#research-repository">Medicinal Chemistry</a></li>
+                        <li><a href="#research-repository">Pharmaceutics</a></li>
+                        <li><a href="#research-repository">Pharmacology</a></li>
+                        <li><a href="#research-repository">Phytochemistry</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-col-title">For Authors</h4>
+                    <ul class="footer-link-list">
+                        <li><a href="authors.html">Author Hub</a></li>
+                        <li><a href="authors.html#guidelines">Submission Guidelines</a></li>
+                        <li><a href="authors.html#waiver-policy">Fee Waiver Policy</a></li>
+                        <li><a href="authors.html#templates">Manuscript Templates</a></li>
+                        <li><a href="authors.html#ethics">Ethical Standards</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-col-title">Journal Info</h4>
+                    <ul class="footer-link-list">
+                        <li><a href="authors.html#editorial-board">Editorial Board</a></li>
+                        <li><a href="#standards-section">Peer-Review Policy</a></li>
+                        <li><a href="#standards-section">Open Access Licensing</a></li>
+                        <li><a href="#standards-section">Indexing &amp; Metrics</a></li>
+                        <li><a href="authors.html#contact">Contact Editorial Office</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-col-title">Connect</h4>
+                    <ul class="footer-link-list">
+                        <li><a href="#">Crossmark Record</a></li>
+                        <li><a href="#">ORCID Integration</a></li>
+                        <li><a href="#">DOAJ Registry</a></li>
+                        <li><a href="#">PubMed Central</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-legal-bar">
+                <span>&copy; 2026 PharmSci Online Publishing Group. All articles distributed under CC-BY 4.0.</span>
+                <div style="display: flex; gap: 16px;">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Legal &amp; Compliance</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive JavaScript Engine -->
+    <script src="main.js"></script>
+</body>
+</html>
